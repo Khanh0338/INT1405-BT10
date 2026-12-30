@@ -1,0 +1,26 @@
+[KEY_SERVER] LKH Binary Tree Initialized (N=8, h=3); 7 thành viên, chỗ số 8 còn trống.
+[ABAC_ENGINE] Policy Evaluation PASSED (role=Publisher, time=09:00).
+[KEY_SERVER] Multicast Dispatch: AES-256-GCM Payload Encrypted under Root Key.
+
+[CLIENT_8] Joining Group... LKH Rekey Sent: 3 Encrypted Blocks (+4 unicast cho thành viên mới).
+[ABAC_ENGINE] Policy Evaluation PASSED (role=Publisher, time=10:00).
+[KEY_SERVER] Multicast Dispatch: AES-256-GCM Payload Encrypted under Root Key.
+[CHECK] Backward secrecy: Client_8 KHÔNG giải mã được M1 đã ghi lại.
+
+[CLIENT_7] Leaving Group... Executing Forward Secrecy Rekey.
+[KEY_SERVER] Generated 5 Rekey Blocks (2h-1 = 5). Revoked Client_7.
+[CLIENT_1] Received Rekey Msg -> Updated Path Keys to Root Key K_0_New.
+[ABAC_ENGINE] Policy Evaluation PASSED (role=Publisher, time=11:00).
+[KEY_SERVER] Multicast Dispatch: AES-256-GCM Payload Encrypted under Root Key.
+[CHECK] Forward secrecy: Client_7 nhận ciphertext M3 nhưng KHÔNG giải mã được.
+
+[ABAC_ENGINE] Policy Evaluation DENIED (role=Subscriber, time=10:00).
+[ABAC_ENGINE] Policy Evaluation DENIED (role=Publisher, time=20:00).
+[ABAC_ENGINE] Policy Evaluation PASSED (role=Publisher, time=18:00).
+[KEY_SERVER] Multicast Dispatch: AES-256-GCM Payload Encrypted under Root Key.
+
+== Số khối rekey khi 1 người rời: LKH (2·log2 N - 1) so với gửi lẻ (N-1)
+   N=8         LKH=5   unicast=7
+   N=64        LKH=11  unicast=63
+   N=1024      LKH=19  unicast=1023
+   N=1000000   LKH=39  unicast=999999
